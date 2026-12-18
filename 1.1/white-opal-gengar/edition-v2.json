@@ -1,0 +1,139 @@
+{
+  "buildNumber": 217,
+  "ed25519KeyHex": "09ec1a66ed8d17ba71e3fb86ffcfa571d5d9e76ce22bb63cdf31c559754c68aa",
+  "ed25519SignatureHex": "a88ae3c5c1441377a5810eb98a857cf0ea1d2c6ff0f5c58ec6e2f5cf759e0c027c784256cfaa6ff5013cb4492a30515a9225b1aff367fbabdeb43496b2163300",
+  "layoutVersion": 2,
+  "schemaVersion": 2,
+  "slices": [
+    {
+      "bytes": 923280,
+      "codecFourCC": "avc1",
+      "fps": 12,
+      "height": 272,
+      "profile": "inch43",
+      "role": "dash",
+      "sha256Hex": "43b94a4cdd07863056060dc855e27190a5e7b3704ec1a4c08e706119e4e31c59",
+      "width": 480
+    },
+    {
+      "bytes": 950018,
+      "codecFourCC": "avc1",
+      "fps": 12,
+      "height": 272,
+      "profile": "inch43",
+      "role": "nitro",
+      "sha256Hex": "8406f4817fb308422902c9d8d60d4a6a94712931a34004dd7057449a139e3271",
+      "width": 480
+    },
+    {
+      "bytes": 2453021,
+      "codecFourCC": "avc1",
+      "fps": 25,
+      "height": 480,
+      "profile": "inch50",
+      "role": "dash",
+      "sha256Hex": "53e820a0cda909e31130c2543c735b4fa77edc715e41d0d39e5b7f6afb3742ad",
+      "width": 848
+    },
+    {
+      "bytes": 2479903,
+      "codecFourCC": "avc1",
+      "fps": 25,
+      "height": 480,
+      "profile": "inch50",
+      "role": "nitro",
+      "sha256Hex": "1554926b18e41fe47dc17a017c7ff5ba7875048c0ac133ec1880758a76dc1e79",
+      "width": 848
+    },
+    {
+      "bytes": 1339935,
+      "codecFourCC": "avc1",
+      "fps": 20,
+      "height": 480,
+      "profile": "inch50_direct20",
+      "role": "dash",
+      "sha256Hex": "5655396467967451de2c8b9ec84038bd8b945fcb9d537fb945d6eff616662952",
+      "width": 848
+    },
+    {
+      "bytes": 1342456,
+      "codecFourCC": "avc1",
+      "fps": 20,
+      "height": 480,
+      "profile": "inch50_direct20",
+      "role": "nitro",
+      "sha256Hex": "8fce06f891b28d65e5a4b35c2ddc82f55e18b662df5849a34b86a5cd8f4a5871",
+      "width": 848
+    },
+    {
+      "bytes": 3459292,
+      "codecFourCC": "avc1",
+      "fps": 25,
+      "height": 600,
+      "profile": "inch70",
+      "role": "dash",
+      "sha256Hex": "3f6609f85e6ea5199f4935c2c9af88daeb2ed826fb8b240b08ad441e5d98afd5",
+      "width": 1024
+    },
+    {
+      "bytes": 3492921,
+      "codecFourCC": "avc1",
+      "fps": 25,
+      "height": 600,
+      "profile": "inch70",
+      "role": "nitro",
+      "sha256Hex": "5cb82a79f3941616d1be3af113762f3cbf7e4a44be5a57cd2bb473b4c2f06467",
+      "width": 1024
+    },
+    {
+      "bytes": 2800542,
+      "codecFourCC": "hvc1",
+      "fps": 25,
+      "height": 1440,
+      "profile": "phone",
+      "role": "hero",
+      "sha256Hex": "65f393a5ec8bf174e3c6633c430e200a42a4a032a3c8073e80d6056e7cdb07bc",
+      "width": 1080
+    }
+  ],
+  "themeID": "white-opal-gengar",
+  "version": "2.1.0",
+  "visualAnchorsByProfile": {
+    "inch43": {
+      "characterSafeMaxXNorm": 0.69,
+      "characterSafeMaxYNorm": 0.8,
+      "characterSafeMinXNorm": 0.31,
+      "characterSafeMinYNorm": 0.12,
+      "dialCenterXNorm": 0.5117924528301887,
+      "dialCenterYNorm": 0.6458333333333334,
+      "eyeRadiusNorm": 0.07083333333333333,
+      "eyesYNorm": 0.25416666666666665,
+      "leftEyeXNorm": 0.45047169811320753,
+      "rightEyeXNorm": 0.5495283018867925
+    },
+    "inch50": {
+      "characterSafeMaxXNorm": 0.7,
+      "characterSafeMaxYNorm": 0.8,
+      "characterSafeMinXNorm": 0.31,
+      "characterSafeMinYNorm": 0.12,
+      "dialCenterXNorm": 0.5117924528301887,
+      "dialCenterYNorm": 0.6458333333333334,
+      "eyeRadiusNorm": 0.07083333333333333,
+      "eyesYNorm": 0.25416666666666665,
+      "leftEyeXNorm": 0.45047169811320753,
+      "rightEyeXNorm": 0.5495283018867925
+    },
+    "inch70": {
+      "characterSafeMaxXNorm": 0.7,
+      "characterSafeMaxYNorm": 0.72,
+      "characterSafeMinXNorm": 0.31,
+      "characterSafeMinYNorm": 0.12,
+      "dialCenterXNorm": 0.5107421875,
+      "dialCenterYNorm": 0.6383333333333333,
+      "eyeRadiusNorm": 0.07083333333333333,
+      "eyesYNorm": 0.25416666666666665,
+      "leftEyeXNorm": 0.4484,
+      "rightEyeXNorm": 0.5516
+    }
+  }
+}

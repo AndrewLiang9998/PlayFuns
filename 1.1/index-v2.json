@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 2,
+  "frozenThemes1Compat": true,
+  "cdnMaxSliceBytes": 4194304,
+  "themes": [
+    {
+      "themeID": "charizard-inferno",
+      "version": "2.1.0",
+      "buildNumber": 217,
+      "layoutVersion": 2,
+      "sliceCount": 9,
+      "totalBytes": 20029960,
+      "maxSliceBytes": 3508070,
+      "ed25519KeyHex": "09ec1a66ed8d17ba71e3fb86ffcfa571d5d9e76ce22bb63cdf31c559754c68aa",
+      "manifestPath": "themes-2/1.1/charizard-inferno/edition-v2.json",
+      "manifestSHA256": "a9043b4d3284f5f2cbd25551ecfdf5b13a9f7c99b9af84a29057e0b39228c5f7"
+    },
+    {
+      "themeID": "crimson-ronin",
+      "version": "2.1.0",
+      "buildNumber": 217,
+      "layoutVersion": 2,
+      "sliceCount": 9,
+      "totalBytes": 19510814,
+      "maxSliceBytes": 3483047,
+      "ed25519KeyHex": "09ec1a66ed8d17ba71e3fb86ffcfa571d5d9e76ce22bb63cdf31c559754c68aa",
+      "manifestPath": "themes-2/1.1/crimson-ronin/edition-v2.json",
+      "manifestSHA256": "bf57a27636628ec0998899a633e9638e1fde863e6af488fea32548a29137dc36"
+    },
+    {
+      "themeID": "eva01-shinji",
+      "version": "2.1.0",
+      "buildNumber": 217,
+      "layoutVersion": 2,
+      "sliceCount": 9,
+      "totalBytes": 19289726,
+      "maxSliceBytes": 3558422,
+      "ed25519KeyHex": "09ec1a66ed8d17ba71e3fb86ffcfa571d5d9e76ce22bb63cdf31c559754c68aa",
+      "manifestPath": "themes-2/1.1/eva01-shinji/edition-v2.json",
+      "manifestSHA256": "96669fba50961bace40c4b4c4de8702076b832a660c9862486469a51a99eb89a"
+    },
+    {
+      "themeID": "eva03-toji",
+      "version": "2.1.0",
+      "buildNumber": 217,
+      "layoutVersion": 2,
+      "sliceCount": 9,
+      "totalBytes": 12891100,
+      "maxSliceBytes": 3488016,
+      "ed25519KeyHex": "09ec1a66ed8d17ba71e3fb86ffcfa571d5d9e76ce22bb63cdf31c559754c68aa",
+      "manifestPath": "themes-2/1.1/eva03-toji/edition-v2.json",
+      "manifestSHA256": "a333576ac696b1df16ae6d7926fc85112cd5ad6d618c903351532dae147c46f6"
+    },
+    {
+      "themeID": "white-opal-gengar",
+      "version": "2.1.0",
+      "buildNumber": 217,
+      "layoutVersion": 2,
+      "sliceCount": 9,
+      "totalBytes": 19241368,
+      "maxSliceBytes": 3492921,
+      "ed25519KeyHex": "09ec1a66ed8d17ba71e3fb86ffcfa571d5d9e76ce22bb63cdf31c559754c68aa",
+      "manifestPath": "themes-2/1.1/white-opal-gengar/edition-v2.json",
+      "manifestSHA256": "83eb6c40ce98c01a65142193b6bef77ff3117ac8ab68b9ae9440eb9c086d539b"
+    }
+  ]
+}

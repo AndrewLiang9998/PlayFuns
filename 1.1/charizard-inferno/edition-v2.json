@@ -1,0 +1,139 @@
+{
+  "buildNumber": 217,
+  "ed25519KeyHex": "09ec1a66ed8d17ba71e3fb86ffcfa571d5d9e76ce22bb63cdf31c559754c68aa",
+  "ed25519SignatureHex": "d97ead53f4f2446dc5d443fc65504d78a770d0170bf4a0f2b808c9c99c3566ef15250d5da27706480c522b0064e99165b6c2b6ad9920712f8e704462a9028b09",
+  "layoutVersion": 2,
+  "schemaVersion": 2,
+  "slices": [
+    {
+      "bytes": 913836,
+      "codecFourCC": "avc1",
+      "fps": 12,
+      "height": 272,
+      "profile": "inch43",
+      "role": "dash",
+      "sha256Hex": "cb55b60542097cd0927c97ed9c814f17cbd462e178eda2e0dab7b42667bbfaed",
+      "width": 480
+    },
+    {
+      "bytes": 940765,
+      "codecFourCC": "avc1",
+      "fps": 12,
+      "height": 272,
+      "profile": "inch43",
+      "role": "nitro",
+      "sha256Hex": "116d42b0900ff9f9a2e6c2d124459a9975e9b2c725f19e076ac88c8add958b0e",
+      "width": 480
+    },
+    {
+      "bytes": 2450949,
+      "codecFourCC": "avc1",
+      "fps": 25,
+      "height": 480,
+      "profile": "inch50",
+      "role": "dash",
+      "sha256Hex": "db977dfb3aafacde7a8ed3cb3e4544125c1034aa0d020066602445f850ab81da",
+      "width": 848
+    },
+    {
+      "bytes": 2494274,
+      "codecFourCC": "avc1",
+      "fps": 25,
+      "height": 480,
+      "profile": "inch50",
+      "role": "nitro",
+      "sha256Hex": "61ff0e4d3e42526ef97c4a300d80f7a23cb994194bb9534dbf38e4c1a79b73e9",
+      "width": 848
+    },
+    {
+      "bytes": 1446629,
+      "codecFourCC": "avc1",
+      "fps": 20,
+      "height": 480,
+      "profile": "inch50_direct20",
+      "role": "dash",
+      "sha256Hex": "23957f2b5ceb73f5c258751bdd3a1b59ee1e0692af542ff7b72eb172f8e5a533",
+      "width": 848
+    },
+    {
+      "bytes": 1387584,
+      "codecFourCC": "avc1",
+      "fps": 20,
+      "height": 480,
+      "profile": "inch50_direct20",
+      "role": "nitro",
+      "sha256Hex": "364430f629f178d37a047aaaa9569fd98bb7d3d75a7742944649641e619da777",
+      "width": 848
+    },
+    {
+      "bytes": 3454054,
+      "codecFourCC": "avc1",
+      "fps": 25,
+      "height": 600,
+      "profile": "inch70",
+      "role": "dash",
+      "sha256Hex": "7883033cfcd64bfe8c755fa874077bada9017e61da4984794299d488cae3ab44",
+      "width": 1024
+    },
+    {
+      "bytes": 3508070,
+      "codecFourCC": "avc1",
+      "fps": 25,
+      "height": 600,
+      "profile": "inch70",
+      "role": "nitro",
+      "sha256Hex": "999ce5ff6ee823f60cf3d8d6fc7e60ece291d3057ba6fffceab4f28b569dbb60",
+      "width": 1024
+    },
+    {
+      "bytes": 3433799,
+      "codecFourCC": "hvc1",
+      "fps": 25,
+      "height": 1440,
+      "profile": "phone",
+      "role": "hero",
+      "sha256Hex": "5725c8ca96f366a47f56f644735d100e52239234cae5a25126d187ba5dbc5594",
+      "width": 1080
+    }
+  ],
+  "themeID": "charizard-inferno",
+  "version": "2.1.0",
+  "visualAnchorsByProfile": {
+    "inch43": {
+      "characterSafeMaxXNorm": 0.68,
+      "characterSafeMaxYNorm": 0.82,
+      "characterSafeMinXNorm": 0.3,
+      "characterSafeMinYNorm": 0.12,
+      "dialCenterXNorm": 0.5754716981132075,
+      "dialCenterYNorm": 0.59375,
+      "eyeRadiusNorm": 0.056,
+      "eyesYNorm": 0.275,
+      "leftEyeXNorm": 0.476,
+      "rightEyeXNorm": 0.524
+    },
+    "inch50": {
+      "characterSafeMaxXNorm": 0.71,
+      "characterSafeMaxYNorm": 0.82,
+      "characterSafeMinXNorm": 0.34,
+      "characterSafeMinYNorm": 0.12,
+      "dialCenterXNorm": 0.5754716981132075,
+      "dialCenterYNorm": 0.59375,
+      "eyeRadiusNorm": 0.05416666666666667,
+      "eyesYNorm": 0.275,
+      "leftEyeXNorm": 0.47641509433962265,
+      "rightEyeXNorm": 0.5235849056603774
+    },
+    "inch70": {
+      "characterSafeMaxXNorm": 0.72,
+      "characterSafeMaxYNorm": 0.72,
+      "characterSafeMinXNorm": 0.34,
+      "characterSafeMinYNorm": 0.1,
+      "dialCenterXNorm": 0.5754716981132075,
+      "dialCenterYNorm": 0.59375,
+      "eyeRadiusNorm": 0.054,
+      "eyesYNorm": 0.268,
+      "leftEyeXNorm": 0.476,
+      "rightEyeXNorm": 0.524
+    }
+  }
+}

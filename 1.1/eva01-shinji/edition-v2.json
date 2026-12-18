@@ -1,0 +1,139 @@
+{
+  "buildNumber": 217,
+  "ed25519KeyHex": "09ec1a66ed8d17ba71e3fb86ffcfa571d5d9e76ce22bb63cdf31c559754c68aa",
+  "ed25519SignatureHex": "9ebd1ae4868a7a2e2efaf95d990ec185e21762316acfdf0da8c0cc7e37fa61c4df30be1c20cdac2a9b5f16d3c6ef01e7549514fd78790b416d76cf38c1d23406",
+  "layoutVersion": 2,
+  "schemaVersion": 2,
+  "slices": [
+    {
+      "bytes": 887271,
+      "codecFourCC": "avc1",
+      "fps": 12,
+      "height": 272,
+      "profile": "inch43",
+      "role": "dash",
+      "sha256Hex": "25d4bdb1c656560d0a98ca716bce14dc4ec5eaccffb5ab7168f4c4c3b5f2bac4",
+      "width": 480
+    },
+    {
+      "bytes": 959195,
+      "codecFourCC": "avc1",
+      "fps": 12,
+      "height": 272,
+      "profile": "inch43",
+      "role": "nitro",
+      "sha256Hex": "88c2407ddc904df61614730003fb6bde41da93986cee54ff444a9be7bba2dd44",
+      "width": 480
+    },
+    {
+      "bytes": 2351003,
+      "codecFourCC": "avc1",
+      "fps": 25,
+      "height": 480,
+      "profile": "inch50",
+      "role": "dash",
+      "sha256Hex": "4f3b5bd907fb05ac0c36b864ddd11af3a7446a5abbd4facb80ec190759efe89f",
+      "width": 848
+    },
+    {
+      "bytes": 2528991,
+      "codecFourCC": "avc1",
+      "fps": 25,
+      "height": 480,
+      "profile": "inch50",
+      "role": "nitro",
+      "sha256Hex": "8c3020c59c8a5f4c1ade0685c657093ded99129deca66fa05a4dfb8903c42e15",
+      "width": 848
+    },
+    {
+      "bytes": 1346960,
+      "codecFourCC": "avc1",
+      "fps": 20,
+      "height": 480,
+      "profile": "inch50_direct20",
+      "role": "dash",
+      "sha256Hex": "09be7f8bb99760019f333031a8187270645bcdae1b303c1b5a94338a1de0ec8b",
+      "width": 848
+    },
+    {
+      "bytes": 1428844,
+      "codecFourCC": "avc1",
+      "fps": 20,
+      "height": 480,
+      "profile": "inch50_direct20",
+      "role": "nitro",
+      "sha256Hex": "455bb5fff27b0881728122ebbff8f2913788976cf532b4d9a175d76745b04b8c",
+      "width": 848
+    },
+    {
+      "bytes": 3305225,
+      "codecFourCC": "avc1",
+      "fps": 25,
+      "height": 600,
+      "profile": "inch70",
+      "role": "dash",
+      "sha256Hex": "7be4f0ab49b77814f928e259bbe08d72dc9beba26ece66a42b158e23c952f9c8",
+      "width": 1024
+    },
+    {
+      "bytes": 3558422,
+      "codecFourCC": "avc1",
+      "fps": 25,
+      "height": 600,
+      "profile": "inch70",
+      "role": "nitro",
+      "sha256Hex": "591766c80c9dba193adc04c1da533d7efbf5df237662357f29b2ab376a197d8a",
+      "width": 1024
+    },
+    {
+      "bytes": 2923815,
+      "codecFourCC": "hvc1",
+      "fps": 25,
+      "height": 1440,
+      "profile": "phone",
+      "role": "hero",
+      "sha256Hex": "d255b3b1c376682d190853eab700bff8f08666bcc968653d19fdf77cd7c090d5",
+      "width": 1080
+    }
+  ],
+  "themeID": "eva01-shinji",
+  "version": "2.1.0",
+  "visualAnchorsByProfile": {
+    "inch43": {
+      "characterSafeMaxXNorm": 0.62,
+      "characterSafeMaxYNorm": 0.86,
+      "characterSafeMinXNorm": 0.16,
+      "characterSafeMinYNorm": 0.18,
+      "dialCenterXNorm": 0.435,
+      "dialCenterYNorm": 0.515,
+      "eyeRadiusNorm": 0.058,
+      "eyesYNorm": 0.35,
+      "leftEyeXNorm": 0.462,
+      "rightEyeXNorm": 0.538
+    },
+    "inch50": {
+      "characterSafeMaxXNorm": 0.62,
+      "characterSafeMaxYNorm": 0.86,
+      "characterSafeMinXNorm": 0.14,
+      "characterSafeMinYNorm": 0.2,
+      "dialCenterXNorm": 0.5070754716981132,
+      "dialCenterYNorm": 0.44166666666666665,
+      "eyeRadiusNorm": 0.058333333333333334,
+      "eyesYNorm": 0.35,
+      "leftEyeXNorm": 0.46226415094339623,
+      "rightEyeXNorm": 0.5377358490566038
+    },
+    "inch70": {
+      "characterSafeMaxXNorm": 0.66,
+      "characterSafeMaxYNorm": 0.72,
+      "characterSafeMinXNorm": 0.16,
+      "characterSafeMinYNorm": 0.16,
+      "dialCenterXNorm": 0.505,
+      "dialCenterYNorm": 0.485,
+      "eyeRadiusNorm": 0.058,
+      "eyesYNorm": 0.342,
+      "leftEyeXNorm": 0.462,
+      "rightEyeXNorm": 0.538
+    }
+  }
+}
